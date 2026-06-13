@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360">
+  <rect width="100%" height="100%" fill="#071226"/>
+  <g fill="#ff7aa2">
+    <path d="M200 80c40-20 120-20 160 0v160h-160z"/>
+    <circle cx="320" cy="120" r="8" fill="#fff"/>
+  </g>
+  <text x="50%" y="88%" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#ffcce0" text-anchor="middle">Fashion</text>
+</svg>

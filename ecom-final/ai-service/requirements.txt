@@ -1,0 +1,8 @@
+fastapi>=0.115
+uvicorn[standard]>=0.30
+requests>=2.32
+numpy>=1.26
+faiss-cpu>=1.8.0
+neo4j>=5.24
+openai>=1.40
+gunicorn>=20.1
